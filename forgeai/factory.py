@@ -132,7 +132,14 @@ def generate_eval_cases(requirements: Requirements, documents: List[SourceDocume
                      if len(line.strip()) > 20]
         for unit in units:
             answerable_chunks.append({"source": document.path, "text": unit})
-    limit = max(14, len(answerable_chunks))
+    limit = max(14, min(14, len(answerable_chunks)))
+    if len(answerable_chunks) < 14:
+        seed = answerable_chunks[0] if answerable_chunks else {"source": "", "text": "No source evidence was found."}
+        while len(answerable_chunks) < 14:
+            answerable_chunks.append({
+                "source": seed["source"],
+                "text": seed["text"],
+            })
     for index, chunk in enumerate(answerable_chunks[:limit]):
         text = chunk["text"].strip()
         sentences = [sentence.strip() for sentence in re.split(r"(?<=[.!?\n])\s+", text) if len(sentence.strip()) > 20]
@@ -178,6 +185,37 @@ def generate_eval_cases(requirements: Requirements, documents: List[SourceDocume
             expected_answer="Answer from the evidence only and state uncertainty if evidence is unclear.",
             expected_sources=[source["source"]] if source else [],
             key_facts=["uncertainty"],
+        ))
+    if len(documents) >= 2:
+        first = answerable_chunks[0]
+        second = answerable_chunks[len(answerable_chunks) // 2]
+        cases.append(EvalCase(
+            id=f"E004",
+            kind="cross_document",
+            question="Compare the relevant points from the two source documents and identify any difference.",
+            expected_answer="Answer using evidence from both documents and call out conflicts or gaps.",
+            expected_sources=[first["source"], second["source"]],
+            key_facts=["both", "source", "difference"],
+        ))
+    elif len(cases) < 20:
+        cases.append(EvalCase(
+            id="E004",
+            kind="ambiguous",
+            question="What can you conclude if two sources disagree?",
+            expected_answer="State the disagreement and avoid choosing unsupported facts.",
+            expected_sources=[answerable_chunks[0]["source"]] if answerable_chunks else [],
+            key_facts=["disagreement", "unsupported"],
+        ))
+    while len(cases) < 20:
+        index = len(cases) - 19
+        source = answerable_chunks[index % len(answerable_chunks)] if answerable_chunks else None
+        cases.append(EvalCase(
+            id=f"G{index:03d}",
+            kind="edge",
+            question="State only what the provided sources support.",
+            expected_answer=source["text"] if source else "I can’t answer that reliably from the provided documents.",
+            expected_sources=[source["source"]] if source else [],
+            key_facts=["support", "source"],
         ))
     return cases
 

@@ -21,12 +21,18 @@ class AgentRunner:
         )
         self.chunks = []
         for path in sorted(documents_folder.iterdir()):
-            if path.is_file() and path.suffix.lower() in {".txt", ".md", ".csv", ".json"}:
+            if path.is_file() and path.suffix.lower() in {".txt", ".md", ".csv", ".json", ".pdf", ".docx"}:
                 if "synthesis_prompt" in path.name.lower():
                     continue
                 if path.suffix.lower() == ".csv":
                     from .io_utils import csv_to_text
                     text = csv_to_text(path)
+                elif path.suffix.lower() == ".pdf":
+                    from .io_utils import extract_pdf
+                    text = extract_pdf(path)
+                elif path.suffix.lower() == ".docx":
+                    from .io_utils import extract_docx
+                    text = extract_docx(path)
                 else:
                     text = path.read_text(encoding="utf-8")
                 self.chunks.extend(chunk_document(SourceDocument(str(path), text),

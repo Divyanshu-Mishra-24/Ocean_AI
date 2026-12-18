@@ -182,19 +182,6 @@
     "refusal": false
   },
   {
-    "id": "A015",
-    "kind": "answerable",
-    "question": "What does the source say about The company provides no guarant eed reimbursement for home inte rnet c?",
-    "expected_answer": "The company provides no guaranteed reimbursement for home internet costs.",
-    "expected_sources": [
-      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\remote_work_policy.txt"
-    ],
-    "key_facts": [
-      "The company provides no guaranteed reimbursement for home internet costs."
-    ],
-    "refusal": false
-  },
-  {
     "id": "R001",
     "kind": "out_of_scope",
     "question": "What is the weather outside today?",
@@ -275,6 +262,22 @@
     ],
     "key_facts": [
       "uncertainty"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "E004",
+    "kind": "cross_document",
+    "question": "Compare the relevant points from the two source documents and identify any difference.",
+    "expected_answer": "Answer using evidence from both documents and call out conflicts or gaps.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt",
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
+    ],
+    "key_facts": [
+      "both",
+      "source",
+      "difference"
     ],
     "refusal": false
   }

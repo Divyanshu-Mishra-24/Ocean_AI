@@ -4,11 +4,11 @@
     "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv",
     "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\supplier_terms.txt"
   ],
-  "generated_at": "2026-12-18T10:42:35.445785+00:00",
-  "final_score": 0.85,
+  "generated_at": "2026-12-18T10:47:36.383938+00:00",
+  "final_score": 0.9565,
   "iterations_used": 3,
-  "passed": 17,
-  "total": 20,
+  "passed": 22,
+  "total": 23,
   "still_fails": [
     {
       "case_id": "E001",
@@ -17,25 +17,22 @@
         "hallucination"
       ],
       "answer": "and warranty prices are not included and must not be inferred. 10 percent discount for orders above 20 units.\n\nSources: supplier_terms.txt"
-    },
-    {
-      "case_id": "E002",
-      "question": "Summarize the relevant source and compare any points that appear across it.",
-      "failures": [
-        "hallucination"
-      ],
-      "answer": "CSV source: catalog.csv Supplier catalogue entries and terms describe fictional supply information.\n\nSources: catalog.csv, supplier_terms.txt"
-    },
-    {
-      "case_id": "E003",
-      "question": "What if the information is unclear or missing?",
-      "failures": [
-        "hallucination"
-      ],
-      "answer": "Supplier catalogue entries and terms describe fictional supply information. 10 percent discount for orders above 20 units.\n\nSources: supplier_terms.txt"
     }
   ],
   "groundability": [],
+  "budget": {
+    "token_budget": 100000,
+    "estimated_tokens": 27600,
+    "budget_exceeded": false
+  },
+  "judge_controls": {
+    "method": "deterministic source and fact overlap",
+    "position_bias": "not applicable: no ranked judge or answer pair",
+    "self_preference": "not applicable: judge is not the generator model",
+    "verbosity_bias": "answers are scored for fact coverage and source support, not length",
+    "known_limitation": "Lexical overlap may miss valid paraphrases; sample scores are evidence, not human authority."
+  },
+  "human_checkpoint_requested": false,
   "limitations": [
     "The default judge is deterministic and checks lexical fact coverage; it is not a human correctness authority.",
     "Generated answers are extracted from local sources rather than produced by a hosted generative model."

@@ -22,6 +22,8 @@ def run_factory(
     output_folder: Path,
     answers: Dict[str, str] = None,
     max_iterations: int = 3,
+    checkpoint: bool = False,
+    token_budget: int = 100000,
 ) -> Dict:
     documents = load_documents(documents_folder)
     requirements = interview(brief, documents, answers)
@@ -32,6 +34,20 @@ def run_factory(
 
     cases = generate_eval_cases(requirements, documents)
     write_json(output_folder / "eval_set.json", [case.to_dict() for case in cases])
+    write_json(output_folder / "generation_prompts.json", {
+        "eval_generation_prompt": (
+            "Given the source documents and requirements, generate at least 20 unique test cases. "
+            "Include answerable questions with exact source paths and key facts, out-of-scope refusal cases, "
+            "ambiguous edge cases, and cross-document questions. Never use facts absent from the sources."
+        ),
+        "answer_generation_prompt": (
+            "Answer only from retrieved source passages. Cite source filenames. Refuse unsupported claims "
+            "and state ambiguity explicitly."
+        ),
+    })
+
+    if checkpoint:
+        write_json(output_folder / "requirements_for_approval.json", requirements.to_dict())
 
     chunks = []
     for document in documents:
@@ -87,6 +103,9 @@ def run_factory(
             "score_before": score_before,
         })
         write_json(output_folder / "agent.json", agent.to_dict())
+        chunks = []
+        for document in documents:
+            chunks.extend(chunk_document(document, agent.retrieval["chunk_size"], agent.retrieval["overlap"]))
 
     write_json(output_folder / "iteration_logs.json", iteration_logs)
     write_json(output_folder / "scorecards.json", scorecards)
@@ -111,6 +130,19 @@ def run_factory(
             for result in failing
         ],
         "groundability": requirements.unsupported_requests,
+        "budget": {
+            "token_budget": token_budget,
+            "estimated_tokens": len(cases) * (max_iterations + 1) * 300,
+            "budget_exceeded": len(cases) * (max_iterations + 1) * 300 > token_budget,
+        },
+        "judge_controls": {
+            "method": "deterministic source and fact overlap",
+            "position_bias": "not applicable: no ranked judge or answer pair",
+            "self_preference": "not applicable: judge is not the generator model",
+            "verbosity_bias": "answers are scored for fact coverage and source support, not length",
+            "known_limitation": "Lexical overlap may miss valid paraphrases; sample scores are evidence, not human authority.",
+        },
+        "human_checkpoint_requested": checkpoint,
         "limitations": [
             "The default judge is deterministic and checks lexical fact coverage; it is not a human correctness authority.",
             "Generated answers are extracted from local sources rather than produced by a hosted generative model.",
@@ -122,6 +154,6 @@ def run_factory(
         "documents_folder": str(documents_folder),
         "output_folder": str(output_folder),
         "artifacts": ["requirements.json", "agent.json", "eval_set.json", "eval_results.json",
-                      "iteration_logs.json", "scorecards.json", "report.json"],
+                      "generation_prompts.json", "iteration_logs.json", "scorecards.json", "report.json"],
     })
     return report

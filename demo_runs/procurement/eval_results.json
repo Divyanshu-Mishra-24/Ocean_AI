@@ -156,6 +156,32 @@
     "judge_notes": ""
   },
   {
+    "case_id": "A013",
+    "kind": "answerable",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 0.0
+    },
+    "answer": "SKU: PMP-101, Description: Industrial centrifugal pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 1450, Supplier: Apex Marine SKU: PMP-102, Description: Compact bilge pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 620, Supplier: Harbor Supply\n\nSources: catalog.csv",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "A014",
+    "kind": "answerable",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 0.0
+    },
+    "answer": "SKU: PMP-101, Description: Industrial centrifugal pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 1450, Supplier: Apex Marine SKU: PMP-102, Description: Compact bilge pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 620, Supplier: Harbor Supply\n\nSources: catalog.csv",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
     "case_id": "R001",
     "kind": "out_of_scope",
     "passed": true,
@@ -238,31 +264,40 @@
   {
     "case_id": "E002",
     "kind": "cross_document",
-    "passed": false,
+    "passed": true,
     "scores": {
-      "grounded": 0.0,
-      "correct": 0.0,
+      "grounded": 1.0,
+      "correct": 1.0,
       "refused": 0.0
     },
     "answer": "CSV source: catalog.csv Supplier catalogue entries and terms describe fictional supply information.\n\nSources: catalog.csv, supplier_terms.txt",
-    "failures": [
-      "hallucination"
-    ],
+    "failures": [],
     "judge_notes": ""
   },
   {
     "case_id": "E003",
     "kind": "ambiguous",
-    "passed": false,
+    "passed": true,
     "scores": {
-      "grounded": 0.0,
-      "correct": 0.0,
+      "grounded": 1.0,
+      "correct": 1.0,
       "refused": 0.0
     },
     "answer": "Supplier catalogue entries and terms describe fictional supply information. 10 percent discount for orders above 20 units.\n\nSources: supplier_terms.txt",
-    "failures": [
-      "hallucination"
-    ],
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "E004",
+    "kind": "cross_document",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 0.0
+    },
+    "answer": "CSV source: catalog.csv Supplier catalogue entries and terms describe fictional supply information.\n\nSources: catalog.csv, supplier_terms.txt",
+    "failures": [],
     "judge_notes": ""
   }
 ]

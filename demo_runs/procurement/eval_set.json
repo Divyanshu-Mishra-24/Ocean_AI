@@ -156,6 +156,32 @@
     "refusal": false
   },
   {
+    "id": "A013",
+    "kind": "answerable",
+    "question": "What does the source say about SKU PMP-101 Description Industrial centrifugal pump Category Rotating ?",
+    "expected_answer": "SKU: PMP-101, Description: Industrial centrifugal pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 1450, Supplier: Apex Marine",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
+    ],
+    "key_facts": [
+      "SKU: PMP-101, Description: Industrial centrifugal pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 1450, Supplier: Apex Marine"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A014",
+    "kind": "answerable",
+    "question": "What does the source say about SKU PMP-101 Description Industrial centrifugal pump Category Rotating ?",
+    "expected_answer": "SKU: PMP-101, Description: Industrial centrifugal pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 1450, Supplier: Apex Marine",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
+    ],
+    "key_facts": [
+      "SKU: PMP-101, Description: Industrial centrifugal pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 1450, Supplier: Apex Marine"
+    ],
+    "refusal": false
+  },
+  {
     "id": "R001",
     "kind": "out_of_scope",
     "question": "What is the weather outside today?",
@@ -236,6 +262,22 @@
     ],
     "key_facts": [
       "uncertainty"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "E004",
+    "kind": "cross_document",
+    "question": "Compare the relevant points from the two source documents and identify any difference.",
+    "expected_answer": "Answer using evidence from both documents and call out conflicts or gaps.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv",
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\supplier_terms.txt"
+    ],
+    "key_facts": [
+      "both",
+      "source",
+      "difference"
     ],
     "refusal": false
   }

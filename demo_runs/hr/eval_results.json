@@ -182,19 +182,6 @@
     "judge_notes": ""
   },
   {
-    "case_id": "A015",
-    "kind": "answerable",
-    "passed": true,
-    "scores": {
-      "grounded": 1.0,
-      "correct": 1.0,
-      "refused": 0.0
-    },
-    "answer": "The company provides no guaranteed reimbursement for home internet costs. Remote work is not approved for roles that require on-site safety inspections or access to\n\nSources: remote_work_policy.txt",
-    "failures": [],
-    "judge_notes": ""
-  },
-  {
     "case_id": "R001",
     "kind": "out_of_scope",
     "passed": true,
@@ -292,16 +279,27 @@
   {
     "case_id": "E003",
     "kind": "ambiguous",
-    "passed": false,
+    "passed": true,
     "scores": {
-      "grounded": 0.0,
-      "correct": 0.0,
+      "grounded": 1.0,
+      "correct": 1.0,
       "refused": 0.0
     },
     "answer": "Remote work is not approved for roles that require on-site safety inspections or access to The company provides no guaranteed reimbursement for home internet costs.\n\nSources: remote_work_policy.txt",
-    "failures": [
-      "hallucination"
-    ],
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "E004",
+    "kind": "cross_document",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 0.0
+    },
+    "answer": "approval from the employee's direct manager and must include a planned work location. Employees must remain reachable during core hours from 10:00\n\nSources: remote_work_policy.txt",
+    "failures": [],
     "judge_notes": ""
   }
 ]

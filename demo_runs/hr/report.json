@@ -4,10 +4,10 @@
     "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt",
     "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\remote_work_policy.txt"
   ],
-  "generated_at": "2026-12-18T10:42:35.421802+00:00",
-  "final_score": 0.8696,
+  "generated_at": "2026-12-18T10:47:36.307858+00:00",
+  "final_score": 0.913,
   "iterations_used": 3,
-  "passed": 20,
+  "passed": 21,
   "total": 23,
   "still_fails": [
     {
@@ -25,17 +25,22 @@
         "hallucination"
       ],
       "answer": "approval from the employee's direct manager and must include a planned work location. Remote work is not approved for roles that require on-site safety inspections or access to\n\nSources: remote_work_policy.txt"
-    },
-    {
-      "case_id": "E003",
-      "question": "What if the information is unclear or missing?",
-      "failures": [
-        "hallucination"
-      ],
-      "answer": "Remote work is not approved for roles that require on-site safety inspections or access to The company provides no guaranteed reimbursement for home internet costs.\n\nSources: remote_work_policy.txt"
     }
   ],
   "groundability": [],
+  "budget": {
+    "token_budget": 100000,
+    "estimated_tokens": 27600,
+    "budget_exceeded": false
+  },
+  "judge_controls": {
+    "method": "deterministic source and fact overlap",
+    "position_bias": "not applicable: no ranked judge or answer pair",
+    "self_preference": "not applicable: judge is not the generator model",
+    "verbosity_bias": "answers are scored for fact coverage and source support, not length",
+    "known_limitation": "Lexical overlap may miss valid paraphrases; sample scores are evidence, not human authority."
+  },
+  "human_checkpoint_requested": false,
   "limitations": [
     "The default judge is deterministic and checks lexical fact coverage; it is not a human correctness authority.",
     "Generated answers are extracted from local sources rather than produced by a hosted generative model."

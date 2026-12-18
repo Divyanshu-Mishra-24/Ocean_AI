@@ -7,6 +7,7 @@
     "agent.json",
     "eval_set.json",
     "eval_results.json",
+    "generation_prompts.json",
     "iteration_logs.json",
     "scorecards.json",
     "report.json"

@@ -1,0 +1,4 @@
+{
+  "eval_generation_prompt": "Given the source documents and requirements, generate at least 20 unique test cases. Include answerable questions with exact source paths and key facts, out-of-scope refusal cases, ambiguous edge cases, and cross-document questions. Never use facts absent from the sources.",
+  "answer_generation_prompt": "Answer only from retrieved source passages. Cite source filenames. Refuse unsupported claims and state ambiguity explicitly."
+}
