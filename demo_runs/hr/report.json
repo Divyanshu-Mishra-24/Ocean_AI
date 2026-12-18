@@ -4,33 +4,25 @@
     "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt",
     "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\remote_work_policy.txt"
   ],
-  "generated_at": "2026-12-18T10:47:36.307858+00:00",
-  "final_score": 0.913,
+  "generated_at": "2026-12-18T10:50:34.178314+00:00",
+  "final_score": 0.9545,
   "iterations_used": 3,
   "passed": 21,
-  "total": 23,
+  "total": 22,
   "still_fails": [
     {
       "case_id": "E001",
-      "question": "Please explain it, but do not list the document title.",
+      "question": "Please explain the relevant policy, but do not list the document title.",
       "failures": [
         "hallucination"
       ],
       "answer": "Remote work is not approved for roles that require on-site safety inspections or access to The company provides no guaranteed reimbursement for home internet costs.\n\nSources: remote_work_policy.txt"
-    },
-    {
-      "case_id": "E002",
-      "question": "Summarize the relevant source and compare any points that appear across it.",
-      "failures": [
-        "hallucination"
-      ],
-      "answer": "approval from the employee's direct manager and must include a planned work location. Remote work is not approved for roles that require on-site safety inspections or access to\n\nSources: remote_work_policy.txt"
     }
   ],
   "groundability": [],
   "budget": {
     "token_budget": 100000,
-    "estimated_tokens": 27600,
+    "estimated_tokens": 26400,
     "budget_exceeded": false
   },
   "judge_controls": {

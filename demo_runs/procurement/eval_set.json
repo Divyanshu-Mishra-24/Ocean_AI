@@ -2,7 +2,7 @@
   {
     "id": "A001",
     "kind": "answerable",
-    "question": "What does the source say about SKU PMP-101 Description Industrial centrifugal pump Category Rotating ?",
+    "question": "What does the source state about SKU PMP-101 Description Industrial centrifugal pump Category Rotating ?",
     "expected_answer": "SKU: PMP-101, Description: Industrial centrifugal pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 1450, Supplier: Apex Marine",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
@@ -15,7 +15,7 @@
   {
     "id": "A002",
     "kind": "answerable",
-    "question": "What does the source say about SKU PMP-102 Description Compact bilge pump Category Rotating equipment?",
+    "question": "According to the document, what is true about SKU PMP-102 Description Compact bilge pump Category Rotating equipment?",
     "expected_answer": "SKU: PMP-102, Description: Compact bilge pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 620, Supplier: Harbor Supply",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
@@ -28,7 +28,7 @@
   {
     "id": "A003",
     "kind": "answerable",
-    "question": "What does the source say about SKU SL-200 Description Mechanical pump seal Category Seals Unit kit?",
+    "question": "Which details are provided for SKU SL-200 Description Mechanical pump seal Category Seals Unit kit?",
     "expected_answer": "SKU: SL-200, Description: Mechanical pump seal, Category: Seals, Unit: kit, Unit Price USD: 95, Supplier: Delta Seals",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
@@ -41,7 +41,7 @@
   {
     "id": "A004",
     "kind": "answerable",
-    "question": "What does the source say about SKU SL-201 Description Silicone gasket kit Category Seals Unit kit?",
+    "question": "What should a reader know about SKU SL-201 Description Silicone gasket kit Category Seals Unit kit?",
     "expected_answer": "SKU: SL-201, Description: Silicone gasket kit, Category: Seals, Unit: kit, Unit Price USD: 38, Supplier: Delta Seals",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
@@ -54,7 +54,7 @@
   {
     "id": "A005",
     "kind": "answerable",
-    "question": "What does the source say about SKU VAL-300 Description Stainless steel gate valve Category Valves Uni?",
+    "question": "What does the source state about SKU VAL-300 Description Stainless steel gate valve Category Valves Uni?",
     "expected_answer": "SKU: VAL-300, Description: Stainless steel gate valve, Category: Valves, Unit: unit, Unit Price USD: 210, Supplier: Portside Components",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
@@ -67,7 +67,7 @@
   {
     "id": "A006",
     "kind": "answerable",
-    "question": "What does the source say about SKU VAL-301 Description Emergency shutoff valve Category Valves Unit u?",
+    "question": "According to the document, what is true about SKU VAL-301 Description Emergency shutoff valve Category Valves Unit u?",
     "expected_answer": "SKU: VAL-301, Description: Emergency shutoff valve, Category: Valves, Unit: unit, Unit Price USD: 480, Supplier: Portside Components",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
@@ -80,7 +80,7 @@
   {
     "id": "A007",
     "kind": "answerable",
-    "question": "What does the source say about Apex Marine confirms a 30-day d elivery estimate for industrial pumps?",
+    "question": "Which details are provided for Apex Marine confirms a 30-day d elivery estimate for industrial pumps?",
     "expected_answer": "Apex Marine confirms a 30-day delivery estimate for industrial pumps.",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\supplier_terms.txt"
@@ -93,7 +93,7 @@
   {
     "id": "A008",
     "kind": "answerable",
-    "question": "What does the source say about percent discount for orders abo ve 20 units?",
+    "question": "What should a reader know about percent discount for orders abo ve 20 units?",
     "expected_answer": "10 percent discount for orders above 20 units.",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\supplier_terms.txt"
@@ -106,7 +106,7 @@
   {
     "id": "A009",
     "kind": "answerable",
-    "question": "What does the source say about Delta Seals ships standard seal kits within?",
+    "question": "What does the source state about Delta Seals ships standard seal kits within?",
     "expected_answer": "Delta Seals ships standard seal kits within",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\supplier_terms.txt"
@@ -119,7 +119,7 @@
   {
     "id": "A010",
     "kind": "answerable",
-    "question": "What does the source say about Portside Components requires a  percent deposit on emergency va lves?",
+    "question": "According to the document, what is true about Portside Components requires a  percent deposit on emergency va lves?",
     "expected_answer": "Portside Components requires a 50 percent deposit on emergency valves.",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\supplier_terms.txt"
@@ -132,7 +132,7 @@
   {
     "id": "A011",
     "kind": "answerable",
-    "question": "What does the source say about Supplier catalogue entries and  terms describe fictional supply inform?",
+    "question": "Which details are provided for Supplier catalogue entries and  terms describe fictional supply inform?",
     "expected_answer": "Supplier catalogue entries and terms describe fictional supply information.",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\supplier_terms.txt"
@@ -145,39 +145,13 @@
   {
     "id": "A012",
     "kind": "answerable",
-    "question": "What does the source say about and warranty prices are not inc luded and must not be inferred?",
+    "question": "What should a reader know about and warranty prices are not inc luded and must not be inferred?",
     "expected_answer": "and warranty prices are not included and must not be inferred.",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\supplier_terms.txt"
     ],
     "key_facts": [
       "and warranty prices are not included and must not be inferred."
-    ],
-    "refusal": false
-  },
-  {
-    "id": "A013",
-    "kind": "answerable",
-    "question": "What does the source say about SKU PMP-101 Description Industrial centrifugal pump Category Rotating ?",
-    "expected_answer": "SKU: PMP-101, Description: Industrial centrifugal pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 1450, Supplier: Apex Marine",
-    "expected_sources": [
-      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
-    ],
-    "key_facts": [
-      "SKU: PMP-101, Description: Industrial centrifugal pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 1450, Supplier: Apex Marine"
-    ],
-    "refusal": false
-  },
-  {
-    "id": "A014",
-    "kind": "answerable",
-    "question": "What does the source say about SKU PMP-101 Description Industrial centrifugal pump Category Rotating ?",
-    "expected_answer": "SKU: PMP-101, Description: Industrial centrifugal pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 1450, Supplier: Apex Marine",
-    "expected_sources": [
-      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
-    ],
-    "key_facts": [
-      "SKU: PMP-101, Description: Industrial centrifugal pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 1450, Supplier: Apex Marine"
     ],
     "refusal": false
   },
@@ -229,7 +203,7 @@
   {
     "id": "E001",
     "kind": "answerable",
-    "question": "Please explain it, but do not list the document title.",
+    "question": "Please explain the relevant policy, but do not list the document title.",
     "expected_answer": "Answer from the evidence only and state uncertainty if evidence is unclear.",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
@@ -241,8 +215,8 @@
   },
   {
     "id": "E002",
-    "kind": "cross_document",
-    "question": "Summarize the relevant source and compare any points that appear across it.",
+    "kind": "ambiguous",
+    "question": "What should you do when the information is unclear or missing?",
     "expected_answer": "Answer from the evidence only and state uncertainty if evidence is unclear.",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
@@ -254,19 +228,6 @@
   },
   {
     "id": "E003",
-    "kind": "ambiguous",
-    "question": "What if the information is unclear or missing?",
-    "expected_answer": "Answer from the evidence only and state uncertainty if evidence is unclear.",
-    "expected_sources": [
-      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
-    ],
-    "key_facts": [
-      "uncertainty"
-    ],
-    "refusal": false
-  },
-  {
-    "id": "E004",
     "kind": "cross_document",
     "question": "Compare the relevant points from the two source documents and identify any difference.",
     "expected_answer": "Answer using evidence from both documents and call out conflicts or gaps.",

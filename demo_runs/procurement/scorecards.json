@@ -1,38 +1,38 @@
 [
   {
     "iteration": 0,
-    "passed": 22,
-    "total": 23,
-    "score": 0.9565,
-    "grounded": 0.9565,
-    "correct": 0.9565,
-    "refused_correctly": 0.2174
+    "passed": 19,
+    "total": 20,
+    "score": 0.95,
+    "grounded": 0.95,
+    "correct": 0.95,
+    "refused_correctly": 0.25
   },
   {
     "iteration": 1,
-    "passed": 22,
-    "total": 23,
-    "score": 0.9565,
-    "grounded": 0.9565,
-    "correct": 0.9565,
-    "refused_correctly": 0.2174
+    "passed": 19,
+    "total": 20,
+    "score": 0.95,
+    "grounded": 0.95,
+    "correct": 0.95,
+    "refused_correctly": 0.25
   },
   {
     "iteration": 2,
-    "passed": 22,
-    "total": 23,
-    "score": 0.9565,
-    "grounded": 0.9565,
-    "correct": 0.9565,
-    "refused_correctly": 0.2174
+    "passed": 19,
+    "total": 20,
+    "score": 0.95,
+    "grounded": 0.95,
+    "correct": 0.95,
+    "refused_correctly": 0.25
   },
   {
     "iteration": 3,
-    "passed": 22,
-    "total": 23,
-    "score": 0.9565,
-    "grounded": 0.9565,
-    "correct": 0.9565,
-    "refused_correctly": 0.2174
+    "passed": 19,
+    "total": 20,
+    "score": 0.95,
+    "grounded": 0.95,
+    "correct": 0.95,
+    "refused_correctly": 0.25
   }
 ]

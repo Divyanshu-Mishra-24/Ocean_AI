@@ -4,15 +4,15 @@
     "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv",
     "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\supplier_terms.txt"
   ],
-  "generated_at": "2026-12-18T10:47:36.383938+00:00",
-  "final_score": 0.9565,
+  "generated_at": "2026-12-18T10:50:34.269315+00:00",
+  "final_score": 0.95,
   "iterations_used": 3,
-  "passed": 22,
-  "total": 23,
+  "passed": 19,
+  "total": 20,
   "still_fails": [
     {
       "case_id": "E001",
-      "question": "Please explain it, but do not list the document title.",
+      "question": "Please explain the relevant policy, but do not list the document title.",
       "failures": [
         "hallucination"
       ],
@@ -22,7 +22,7 @@
   "groundability": [],
   "budget": {
     "token_budget": 100000,
-    "estimated_tokens": 27600,
+    "estimated_tokens": 24000,
     "budget_exceeded": false
   },
   "judge_controls": {

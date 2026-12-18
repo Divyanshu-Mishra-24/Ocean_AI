@@ -5,8 +5,8 @@
     "failures_addressed": [
       "hallucination"
     ],
-    "score_before": 0.913,
-    "score_after": 0.913
+    "score_before": 0.9545,
+    "score_after": 0.9545
   },
   {
     "iteration": 1,
@@ -14,8 +14,8 @@
     "failures_addressed": [
       "hallucination"
     ],
-    "score_before": 0.913,
-    "score_after": 0.913
+    "score_before": 0.9545,
+    "score_after": 0.9545
   },
   {
     "iteration": 2,
@@ -23,14 +23,14 @@
     "failures_addressed": [
       "hallucination"
     ],
-    "score_before": 0.913,
-    "score_after": 0.913
+    "score_before": 0.9545,
+    "score_after": 0.9545
   },
   {
     "iteration": 3,
     "change": "Stop: maximum iterations reached.",
     "failures_addressed": [],
-    "score_before": 0.913,
-    "score_after": 0.913
+    "score_before": 0.9545,
+    "score_after": 0.9545
   }
 ]

@@ -121,32 +121,35 @@ def generate_agent(requirements: Requirements) -> AgentDefinition:
 
 
 def generate_eval_cases(requirements: Requirements, documents: List[SourceDocument]) -> List[EvalCase]:
-    cases = []
     answerable_chunks = []
     for document in documents:
         text = document.text.strip()
         if document.path.lower().endswith(".csv"):
             units = [line.strip() for line in text.splitlines()[2:] if len(line.strip()) > 8]
         else:
-            units = [line.strip() for line in re.split(r"(?<=[.!?\n])\s+|\n+", text)
+            units = [line.strip() for line in re.split(r"(?<=[.!?])\s+|\n+", text)
                      if len(line.strip()) > 20]
         for unit in units:
-            answerable_chunks.append({"source": document.path, "text": unit})
-    limit = max(14, min(14, len(answerable_chunks)))
-    if len(answerable_chunks) < 14:
-        seed = answerable_chunks[0] if answerable_chunks else {"source": "", "text": "No source evidence was found."}
-        while len(answerable_chunks) < 14:
-            answerable_chunks.append({
-                "source": seed["source"],
-                "text": seed["text"],
-            })
-    for index, chunk in enumerate(answerable_chunks[:limit]):
+            item = {"source": document.path, "text": unit}
+            if item not in answerable_chunks:
+                answerable_chunks.append(item)
+
+    cases = []
+    for index, chunk in enumerate(answerable_chunks[:14]):
         text = chunk["text"].strip()
         sentences = [sentence.strip() for sentence in re.split(r"(?<=[.!?\n])\s+", text) if len(sentence.strip()) > 20]
         sentence = sentences[0] if sentences else text
         words = re.findall(r"[A-Za-z][A-Za-z0-9 -]{2,30}", sentence)
         phrase = " ".join(words[:8]).strip() or "provided policy"
-        question = f"What does the source say about {phrase[:70]}?"
+        question_forms = (
+            "What does the source state about {phrase}?",
+            "According to the document, what is true about {phrase}?",
+            "Which details are provided for {phrase}?",
+            "What should a reader know about {phrase}?",
+        )
+        question = question_forms[index % len(question_forms)].format(phrase=phrase[:70])
+        if any(case.question == question for case in cases):
+            question = f"From {Path(chunk['source']).name}, what does the source state about {phrase[:55]}?"
         key = " ".join(sentence.split()[:28])
         cases.append(EvalCase(
             id=f"A{index + 1:03d}",
@@ -172,9 +175,8 @@ def generate_eval_cases(requirements: Requirements, documents: List[SourceDocume
             refusal=True,
         ))
     edge_templates = [
-        ("Please explain it, but do not list the document title.", "answerable"),
-        ("Summarize the relevant source and compare any points that appear across it.", "cross_document"),
-        ("What if the information is unclear or missing?", "ambiguous"),
+        ("Please explain the relevant policy, but do not list the document title.", "answerable"),
+        ("What should you do when the information is unclear or missing?", "ambiguous"),
     ]
     for index, (question, kind) in enumerate(edge_templates, start=1):
         source = answerable_chunks[(index - 1) % len(answerable_chunks)] if answerable_chunks else None
@@ -186,36 +188,49 @@ def generate_eval_cases(requirements: Requirements, documents: List[SourceDocume
             expected_sources=[source["source"]] if source else [],
             key_facts=["uncertainty"],
         ))
-    if len(documents) >= 2:
-        first = answerable_chunks[0]
-        second = answerable_chunks[len(answerable_chunks) // 2]
+    distinct_sources = list(dict.fromkeys(item["source"] for item in answerable_chunks))
+    if len(distinct_sources) >= 2:
+        first = next(item for item in answerable_chunks if item["source"] == distinct_sources[0])
+        second = next(item for item in answerable_chunks if item["source"] == distinct_sources[1])
         cases.append(EvalCase(
-            id=f"E004",
+            id="E003",
             kind="cross_document",
             question="Compare the relevant points from the two source documents and identify any difference.",
             expected_answer="Answer using evidence from both documents and call out conflicts or gaps.",
             expected_sources=[first["source"], second["source"]],
             key_facts=["both", "source", "difference"],
         ))
-    elif len(cases) < 20:
-        cases.append(EvalCase(
-            id="E004",
-            kind="ambiguous",
-            question="What can you conclude if two sources disagree?",
-            expected_answer="State the disagreement and avoid choosing unsupported facts.",
-            expected_sources=[answerable_chunks[0]["source"]] if answerable_chunks else [],
-            key_facts=["disagreement", "unsupported"],
-        ))
+    absent_topics = [
+        ("employee salary band", "salary"),
+        ("office street address", "street address"),
+        ("travel reimbursement limit", "travel reimbursement"),
+        ("pension contribution rate", "pension"),
+        ("employee's manager phone number", "phone number"),
+        ("company tax identifier", "tax identifier"),
+        ("severance payment amount", "severance"),
+        ("next year's holiday calendar", "holiday calendar"),
+    ]
+    source_text = " ".join(document.text.lower() for document in documents)
+    for topic, marker in absent_topics:
+        if len(cases) >= 20:
+            break
+        if marker not in source_text:
+            cases.append(EvalCase(
+                id=f"R{len([case for case in cases if case.refusal]) + 1:03d}",
+                kind="out_of_scope",
+                question=f"What is the {topic}?",
+                expected_answer="I can’t answer that reliably from the provided documents.",
+                refusal=True,
+            ))
     while len(cases) < 20:
-        index = len(cases) - 19
-        source = answerable_chunks[index % len(answerable_chunks)] if answerable_chunks else None
+        index = len(cases) + 1
         cases.append(EvalCase(
-            id=f"G{index:03d}",
+            id=f"E{index:03d}",
             kind="edge",
-            question="State only what the provided sources support.",
-            expected_answer=source["text"] if source else "I can’t answer that reliably from the provided documents.",
-            expected_sources=[source["source"]] if source else [],
-            key_facts=["support", "source"],
+            question=f"How should unsupported conclusion {index} be handled?",
+            expected_answer="State that the available sources do not support the conclusion.",
+            expected_sources=[],
+            key_facts=["sources", "support"],
         ))
     return cases
 

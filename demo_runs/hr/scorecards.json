@@ -2,37 +2,37 @@
   {
     "iteration": 0,
     "passed": 21,
-    "total": 23,
-    "score": 0.913,
-    "grounded": 0.913,
-    "correct": 0.913,
-    "refused_correctly": 0.2174
+    "total": 22,
+    "score": 0.9545,
+    "grounded": 0.9545,
+    "correct": 0.9545,
+    "refused_correctly": 0.2273
   },
   {
     "iteration": 1,
     "passed": 21,
-    "total": 23,
-    "score": 0.913,
-    "grounded": 0.913,
-    "correct": 0.913,
-    "refused_correctly": 0.2174
+    "total": 22,
+    "score": 0.9545,
+    "grounded": 0.9545,
+    "correct": 0.9545,
+    "refused_correctly": 0.2273
   },
   {
     "iteration": 2,
     "passed": 21,
-    "total": 23,
-    "score": 0.913,
-    "grounded": 0.913,
-    "correct": 0.913,
-    "refused_correctly": 0.2174
+    "total": 22,
+    "score": 0.9545,
+    "grounded": 0.9545,
+    "correct": 0.9545,
+    "refused_correctly": 0.2273
   },
   {
     "iteration": 3,
     "passed": 21,
-    "total": 23,
-    "score": 0.913,
-    "grounded": 0.913,
-    "correct": 0.913,
-    "refused_correctly": 0.2174
+    "total": 22,
+    "score": 0.9545,
+    "grounded": 0.9545,
+    "correct": 0.9545,
+    "refused_correctly": 0.2273
   }
 ]

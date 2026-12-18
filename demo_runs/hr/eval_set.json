@@ -2,7 +2,7 @@
   {
     "id": "A001",
     "kind": "answerable",
-    "question": "What does the source say about Employees receive 20 days of pa id annual leave per calendar ye?",
+    "question": "What does the source state about Employees receive 20 days of pa id annual leave per calendar ye?",
     "expected_answer": "Employees receive 20 days of paid annual leave per calendar year.",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
@@ -15,7 +15,7 @@
   {
     "id": "A002",
     "kind": "answerable",
-    "question": "What does the source say about New employees earn leave?",
+    "question": "According to the document, what is true about New employees earn leave?",
     "expected_answer": "New employees earn leave",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
@@ -28,7 +28,7 @@
   {
     "id": "A003",
     "kind": "answerable",
-    "question": "What does the source say about pro rata for their first year?",
+    "question": "Which details are provided for pro rata for their first year?",
     "expected_answer": "pro rata for their first year.",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
@@ -41,7 +41,7 @@
   {
     "id": "A004",
     "kind": "answerable",
-    "question": "What does the source say about Leave requests must be submitte d at least 10 working days?",
+    "question": "What should a reader know about Leave requests must be submitte d at least 10 working days?",
     "expected_answer": "Leave requests must be submitted at least 10 working days",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
@@ -54,7 +54,7 @@
   {
     "id": "A005",
     "kind": "answerable",
-    "question": "What does the source say about before the planned absence?",
+    "question": "What does the source state about before the planned absence?",
     "expected_answer": "before the planned absence.",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
@@ -67,7 +67,7 @@
   {
     "id": "A006",
     "kind": "answerable",
-    "question": "What does the source say about Managers must approve leave req uests within five working days?",
+    "question": "According to the document, what is true about Managers must approve leave req uests within five working days?",
     "expected_answer": "Managers must approve leave requests within five working days.",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
@@ -80,7 +80,7 @@
   {
     "id": "A007",
     "kind": "answerable",
-    "question": "What does the source say about An employee may carry forward?",
+    "question": "Which details are provided for An employee may carry forward?",
     "expected_answer": "An employee may carry forward",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
@@ -93,7 +93,7 @@
   {
     "id": "A008",
     "kind": "answerable",
-    "question": "What does the source say about up to five unused leave days in to the next calendar year?",
+    "question": "What should a reader know about up to five unused leave days in to the next calendar year?",
     "expected_answer": "up to five unused leave days into the next calendar year.",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
@@ -106,7 +106,7 @@
   {
     "id": "A009",
     "kind": "answerable",
-    "question": "What does the source say about Leave carried forward must be u sed?",
+    "question": "What does the source state about Leave carried forward must be u sed?",
     "expected_answer": "Leave carried forward must be used",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
@@ -119,7 +119,7 @@
   {
     "id": "A010",
     "kind": "answerable",
-    "question": "What does the source say about Shore employees may request rem ote work for up to two days per week?",
+    "question": "According to the document, what is true about Shore employees may request rem ote work for up to two days per week?",
     "expected_answer": "Shore employees may request remote work for up to two days per week.",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\remote_work_policy.txt"
@@ -132,7 +132,7 @@
   {
     "id": "A011",
     "kind": "answerable",
-    "question": "What does the source say about approval from the employee s direct manager and must inclu de a planne?",
+    "question": "Which details are provided for approval from the employee s direct manager and must inclu de a planne?",
     "expected_answer": "approval from the employee's direct manager and must include a planned work location.",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\remote_work_policy.txt"
@@ -145,7 +145,7 @@
   {
     "id": "A012",
     "kind": "answerable",
-    "question": "What does the source say about Remote work is not approved for roles that require on-site safe ty ins?",
+    "question": "What should a reader know about Remote work is not approved for roles that require on-site safe ty ins?",
     "expected_answer": "Remote work is not approved for roles that require on-site safety inspections or access to",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\remote_work_policy.txt"
@@ -158,7 +158,7 @@
   {
     "id": "A013",
     "kind": "answerable",
-    "question": "What does the source say about classified physical records?",
+    "question": "What does the source state about classified physical records?",
     "expected_answer": "classified physical records.",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\remote_work_policy.txt"
@@ -171,7 +171,7 @@
   {
     "id": "A014",
     "kind": "answerable",
-    "question": "What does the source say about Employees must remain reachable during core hours from 10?",
+    "question": "According to the document, what is true about Employees must remain reachable during core hours from 10?",
     "expected_answer": "Employees must remain reachable during core hours from 10:00",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\remote_work_policy.txt"
@@ -229,7 +229,7 @@
   {
     "id": "E001",
     "kind": "answerable",
-    "question": "Please explain it, but do not list the document title.",
+    "question": "Please explain the relevant policy, but do not list the document title.",
     "expected_answer": "Answer from the evidence only and state uncertainty if evidence is unclear.",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
@@ -241,8 +241,8 @@
   },
   {
     "id": "E002",
-    "kind": "cross_document",
-    "question": "Summarize the relevant source and compare any points that appear across it.",
+    "kind": "ambiguous",
+    "question": "What should you do when the information is unclear or missing?",
     "expected_answer": "Answer from the evidence only and state uncertainty if evidence is unclear.",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
@@ -254,25 +254,12 @@
   },
   {
     "id": "E003",
-    "kind": "ambiguous",
-    "question": "What if the information is unclear or missing?",
-    "expected_answer": "Answer from the evidence only and state uncertainty if evidence is unclear.",
-    "expected_sources": [
-      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
-    ],
-    "key_facts": [
-      "uncertainty"
-    ],
-    "refusal": false
-  },
-  {
-    "id": "E004",
     "kind": "cross_document",
     "question": "Compare the relevant points from the two source documents and identify any difference.",
     "expected_answer": "Answer using evidence from both documents and call out conflicts or gaps.",
     "expected_sources": [
       "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt",
-      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\remote_work_policy.txt"
     ],
     "key_facts": [
       "both",

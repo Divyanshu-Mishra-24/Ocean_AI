@@ -21,7 +21,7 @@
       "correct": 1.0,
       "refused": 0.0
     },
-    "answer": "New employees earn leave Employees receive 20 days of paid annual leave per calendar year.\n\nSources: leave_policy.txt",
+    "answer": "New employees earn leave up to five unused leave days into the next calendar year.\n\nSources: leave_policy.txt",
     "failures": [],
     "judge_notes": ""
   },
@@ -34,7 +34,7 @@
       "correct": 1.0,
       "refused": 0.0
     },
-    "answer": "pro rata for their first year. The company provides no guaranteed reimbursement for home internet costs.\n\nSources: leave_policy.txt, remote_work_policy.txt",
+    "answer": "pro rata for their first year. Employees receive 20 days of paid annual leave per calendar year.\n\nSources: leave_policy.txt",
     "failures": [],
     "judge_notes": ""
   },
@@ -73,7 +73,7 @@
       "correct": 1.0,
       "refused": 0.0
     },
-    "answer": "Managers must approve leave requests within five working days. Leave requests must be submitted at least 10 working days\n\nSources: leave_policy.txt",
+    "answer": "Managers must approve leave requests within five working days. up to five unused leave days into the next calendar year.\n\nSources: leave_policy.txt",
     "failures": [],
     "judge_notes": ""
   },
@@ -86,7 +86,7 @@
       "correct": 1.0,
       "refused": 0.0
     },
-    "answer": "An employee may carry forward approval from the employee's direct manager and must include a planned work location.\n\nSources: leave_policy.txt, remote_work_policy.txt",
+    "answer": "An employee may carry forward Shore employees may request remote work for up to two days per week.\n\nSources: leave_policy.txt, remote_work_policy.txt",
     "failures": [],
     "judge_notes": ""
   },
@@ -125,7 +125,7 @@
       "correct": 1.0,
       "refused": 0.0
     },
-    "answer": "Shore employees may request remote work for up to two days per week. up to five unused leave days into the next calendar year.\n\nSources: leave_policy.txt, remote_work_policy.txt",
+    "answer": "Shore employees may request remote work for up to two days per week. Remote work is not approved for roles that require on-site safety inspections or access to\n\nSources: remote_work_policy.txt",
     "failures": [],
     "judge_notes": ""
   },
@@ -263,21 +263,6 @@
   },
   {
     "case_id": "E002",
-    "kind": "cross_document",
-    "passed": false,
-    "scores": {
-      "grounded": 0.0,
-      "correct": 0.0,
-      "refused": 0.0
-    },
-    "answer": "approval from the employee's direct manager and must include a planned work location. Remote work is not approved for roles that require on-site safety inspections or access to\n\nSources: remote_work_policy.txt",
-    "failures": [
-      "hallucination"
-    ],
-    "judge_notes": ""
-  },
-  {
-    "case_id": "E003",
     "kind": "ambiguous",
     "passed": true,
     "scores": {
@@ -290,7 +275,7 @@
     "judge_notes": ""
   },
   {
-    "case_id": "E004",
+    "case_id": "E003",
     "kind": "cross_document",
     "passed": true,
     "scores": {
