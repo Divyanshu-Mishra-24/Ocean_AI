@@ -1,0 +1,29 @@
+{
+  "brief": "I need a ship-spares procurement assistant that finds catalogue items, prices, supplier terms, and calculates order totals.",
+  "scope": "I need a ship-spares procurement assistant that finds catalogue items, prices, supplier terms, and calculates order totals.",
+  "audience": "end users",
+  "tone": "professional and concise",
+  "must_answer_topics": [
+    "unit",
+    "category",
+    "description",
+    "supplier",
+    "unit price usd",
+    "delta seals",
+    "pmp-",
+    "portside components"
+  ],
+  "must_refuse_topics": [
+    "unsupported facts not found in the source documents",
+    "requests for personal, legal, medical, or financial advice beyond the provided evidence"
+  ],
+  "unsupported_requests": [],
+  "clarifying_questions": [
+    "What output format should the answer use?",
+    "Who is the primary audience?"
+  ],
+  "source_documents": [
+    "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv",
+    "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\supplier_terms.txt"
+  ]
+}

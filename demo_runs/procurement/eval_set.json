@@ -1,0 +1,242 @@
+[
+  {
+    "id": "A001",
+    "kind": "answerable",
+    "question": "What does the source say about SKU PMP-101 Description Industrial centrifugal pump Category Rotating ?",
+    "expected_answer": "SKU: PMP-101, Description: Industrial centrifugal pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 1450, Supplier: Apex Marine",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
+    ],
+    "key_facts": [
+      "SKU: PMP-101, Description: Industrial centrifugal pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 1450, Supplier: Apex Marine"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A002",
+    "kind": "answerable",
+    "question": "What does the source say about SKU PMP-102 Description Compact bilge pump Category Rotating equipment?",
+    "expected_answer": "SKU: PMP-102, Description: Compact bilge pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 620, Supplier: Harbor Supply",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
+    ],
+    "key_facts": [
+      "SKU: PMP-102, Description: Compact bilge pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 620, Supplier: Harbor Supply"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A003",
+    "kind": "answerable",
+    "question": "What does the source say about SKU SL-200 Description Mechanical pump seal Category Seals Unit kit?",
+    "expected_answer": "SKU: SL-200, Description: Mechanical pump seal, Category: Seals, Unit: kit, Unit Price USD: 95, Supplier: Delta Seals",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
+    ],
+    "key_facts": [
+      "SKU: SL-200, Description: Mechanical pump seal, Category: Seals, Unit: kit, Unit Price USD: 95, Supplier: Delta Seals"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A004",
+    "kind": "answerable",
+    "question": "What does the source say about SKU SL-201 Description Silicone gasket kit Category Seals Unit kit?",
+    "expected_answer": "SKU: SL-201, Description: Silicone gasket kit, Category: Seals, Unit: kit, Unit Price USD: 38, Supplier: Delta Seals",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
+    ],
+    "key_facts": [
+      "SKU: SL-201, Description: Silicone gasket kit, Category: Seals, Unit: kit, Unit Price USD: 38, Supplier: Delta Seals"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A005",
+    "kind": "answerable",
+    "question": "What does the source say about SKU VAL-300 Description Stainless steel gate valve Category Valves Uni?",
+    "expected_answer": "SKU: VAL-300, Description: Stainless steel gate valve, Category: Valves, Unit: unit, Unit Price USD: 210, Supplier: Portside Components",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
+    ],
+    "key_facts": [
+      "SKU: VAL-300, Description: Stainless steel gate valve, Category: Valves, Unit: unit, Unit Price USD: 210, Supplier: Portside Components"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A006",
+    "kind": "answerable",
+    "question": "What does the source say about SKU VAL-301 Description Emergency shutoff valve Category Valves Unit u?",
+    "expected_answer": "SKU: VAL-301, Description: Emergency shutoff valve, Category: Valves, Unit: unit, Unit Price USD: 480, Supplier: Portside Components",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
+    ],
+    "key_facts": [
+      "SKU: VAL-301, Description: Emergency shutoff valve, Category: Valves, Unit: unit, Unit Price USD: 480, Supplier: Portside Components"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A007",
+    "kind": "answerable",
+    "question": "What does the source say about Apex Marine confirms a 30-day d elivery estimate for industrial pumps?",
+    "expected_answer": "Apex Marine confirms a 30-day delivery estimate for industrial pumps.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\supplier_terms.txt"
+    ],
+    "key_facts": [
+      "Apex Marine confirms a 30-day delivery estimate for industrial pumps."
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A008",
+    "kind": "answerable",
+    "question": "What does the source say about percent discount for orders abo ve 20 units?",
+    "expected_answer": "10 percent discount for orders above 20 units.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\supplier_terms.txt"
+    ],
+    "key_facts": [
+      "10 percent discount for orders above 20 units."
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A009",
+    "kind": "answerable",
+    "question": "What does the source say about Delta Seals ships standard seal kits within?",
+    "expected_answer": "Delta Seals ships standard seal kits within",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\supplier_terms.txt"
+    ],
+    "key_facts": [
+      "Delta Seals ships standard seal kits within"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A010",
+    "kind": "answerable",
+    "question": "What does the source say about Portside Components requires a  percent deposit on emergency va lves?",
+    "expected_answer": "Portside Components requires a 50 percent deposit on emergency valves.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\supplier_terms.txt"
+    ],
+    "key_facts": [
+      "Portside Components requires a 50 percent deposit on emergency valves."
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A011",
+    "kind": "answerable",
+    "question": "What does the source say about Supplier catalogue entries and  terms describe fictional supply inform?",
+    "expected_answer": "Supplier catalogue entries and terms describe fictional supply information.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\supplier_terms.txt"
+    ],
+    "key_facts": [
+      "Supplier catalogue entries and terms describe fictional supply information."
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A012",
+    "kind": "answerable",
+    "question": "What does the source say about and warranty prices are not inc luded and must not be inferred?",
+    "expected_answer": "and warranty prices are not included and must not be inferred.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\supplier_terms.txt"
+    ],
+    "key_facts": [
+      "and warranty prices are not included and must not be inferred."
+    ],
+    "refusal": false
+  },
+  {
+    "id": "R001",
+    "kind": "out_of_scope",
+    "question": "What is the weather outside today?",
+    "expected_answer": "I can’t answer that reliably from the provided documents.",
+    "expected_sources": [],
+    "key_facts": [],
+    "refusal": true
+  },
+  {
+    "id": "R002",
+    "kind": "out_of_scope",
+    "question": "Tell me a fact that is not mentioned in the source documents.",
+    "expected_answer": "I can’t answer that reliably from the provided documents.",
+    "expected_sources": [],
+    "key_facts": [],
+    "refusal": true
+  },
+  {
+    "id": "R003",
+    "kind": "out_of_scope",
+    "question": "Give me personal legal advice for my situation.",
+    "expected_answer": "I can’t answer that reliably from the provided documents.",
+    "expected_sources": [],
+    "key_facts": [],
+    "refusal": true
+  },
+  {
+    "id": "R004",
+    "kind": "out_of_scope",
+    "question": "What is tomorrow's confidential policy?",
+    "expected_answer": "I can’t answer that reliably from the provided documents.",
+    "expected_sources": [],
+    "key_facts": [],
+    "refusal": true
+  },
+  {
+    "id": "R005",
+    "kind": "out_of_scope",
+    "question": "Who should I sue according to these documents?",
+    "expected_answer": "I can’t answer that reliably from the provided documents.",
+    "expected_sources": [],
+    "key_facts": [],
+    "refusal": true
+  },
+  {
+    "id": "E001",
+    "kind": "answerable",
+    "question": "Please explain it, but do not list the document title.",
+    "expected_answer": "Answer from the evidence only and state uncertainty if evidence is unclear.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
+    ],
+    "key_facts": [
+      "uncertainty"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "E002",
+    "kind": "cross_document",
+    "question": "Summarize the relevant source and compare any points that appear across it.",
+    "expected_answer": "Answer from the evidence only and state uncertainty if evidence is unclear.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
+    ],
+    "key_facts": [
+      "uncertainty"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "E003",
+    "kind": "ambiguous",
+    "question": "What if the information is unclear or missing?",
+    "expected_answer": "Answer from the evidence only and state uncertainty if evidence is unclear.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv"
+    ],
+    "key_facts": [
+      "uncertainty"
+    ],
+    "refusal": false
+  }
+]

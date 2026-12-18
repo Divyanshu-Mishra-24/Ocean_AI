@@ -1,0 +1,36 @@
+[
+  {
+    "iteration": 0,
+    "change": "Add a claim-grounding verification instruction.",
+    "failures_addressed": [
+      "hallucination"
+    ],
+    "score_before": 0.8696,
+    "score_after": 0.8696
+  },
+  {
+    "iteration": 1,
+    "change": "Add a claim-grounding verification instruction.",
+    "failures_addressed": [
+      "hallucination"
+    ],
+    "score_before": 0.8696,
+    "score_after": 0.8696
+  },
+  {
+    "iteration": 2,
+    "change": "Add a claim-grounding verification instruction.",
+    "failures_addressed": [
+      "hallucination"
+    ],
+    "score_before": 0.8696,
+    "score_after": 0.8696
+  },
+  {
+    "iteration": 3,
+    "change": "Stop: maximum iterations reached.",
+    "failures_addressed": [],
+    "score_before": 0.8696,
+    "score_after": 0.8696
+  }
+]

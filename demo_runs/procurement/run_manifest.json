@@ -1,0 +1,14 @@
+{
+  "brief": "I need a ship-spares procurement assistant that finds catalogue items, prices, supplier terms, and calculates order totals.",
+  "documents_folder": "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs",
+  "output_folder": "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_runs\\procurement",
+  "artifacts": [
+    "requirements.json",
+    "agent.json",
+    "eval_set.json",
+    "eval_results.json",
+    "iteration_logs.json",
+    "scorecards.json",
+    "report.json"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "brief": "I need an assistant that answers HR policy questions for shore staff.",
+  "documents_folder": "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs",
+  "output_folder": "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_runs\\hr",
+  "artifacts": [
+    "requirements.json",
+    "agent.json",
+    "eval_set.json",
+    "eval_results.json",
+    "iteration_logs.json",
+    "scorecards.json",
+    "report.json"
+  ]
+}

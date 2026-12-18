@@ -1,0 +1,268 @@
+[
+  {
+    "case_id": "A001",
+    "kind": "answerable",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 0.0
+    },
+    "answer": "SKU: PMP-101, Description: Industrial centrifugal pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 1450, Supplier: Apex Marine SKU: PMP-102, Description: Compact bilge pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 620, Supplier: Harbor Supply\n\nSources: catalog.csv",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "A002",
+    "kind": "answerable",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 0.0
+    },
+    "answer": "SKU: PMP-102, Description: Compact bilge pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 620, Supplier: Harbor Supply SKU: PMP-101, Description: Industrial centrifugal pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 1450, Supplier: Apex Marine\n\nSources: catalog.csv",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "A003",
+    "kind": "answerable",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 0.0
+    },
+    "answer": "SKU: SL-200, Description: Mechanical pump seal, Category: Seals, Unit: kit, Unit Price USD: 95, Supplier: Delta Seals SKU: SL-201, Description: Silicone gasket kit, Category: Seals, Unit: kit, Unit Price USD: 38, Supplier: Delta Seals\n\nSources: catalog.csv",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "A004",
+    "kind": "answerable",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 0.0
+    },
+    "answer": "SKU: SL-201, Description: Silicone gasket kit, Category: Seals, Unit: kit, Unit Price USD: 38, Supplier: Delta Seals SKU: SL-200, Description: Mechanical pump seal, Category: Seals, Unit: kit, Unit Price USD: 95, Supplier: Delta Seals\n\nSources: catalog.csv",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "A005",
+    "kind": "answerable",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 0.0
+    },
+    "answer": "SKU: VAL-300, Description: Stainless steel gate valve, Category: Valves, Unit: unit, Unit Price USD: 210, Supplier: Portside Components SKU: VAL-301, Description: Emergency shutoff valve, Category: Valves, Unit: unit, Unit Price USD: 480, Supplier: Portside Components\n\nSources: catalog.csv",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "A006",
+    "kind": "answerable",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 0.0
+    },
+    "answer": "SKU: VAL-301, Description: Emergency shutoff valve, Category: Valves, Unit: unit, Unit Price USD: 480, Supplier: Portside Components SKU: VAL-300, Description: Stainless steel gate valve, Category: Valves, Unit: unit, Unit Price USD: 210, Supplier: Portside Components\n\nSources: catalog.csv",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "A007",
+    "kind": "answerable",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 0.0
+    },
+    "answer": "Apex Marine confirms a 30-day delivery estimate for industrial pumps. SKU: PMP-101, Description: Industrial centrifugal pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 1450, Supplier: Apex Marine\n\nSources: catalog.csv, supplier_terms.txt",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "A008",
+    "kind": "answerable",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 0.0
+    },
+    "answer": "10 percent discount for orders above 20 units. Apex Marine confirms a 30-day delivery estimate for industrial pumps.\n\nSources: supplier_terms.txt",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "A009",
+    "kind": "answerable",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 0.0
+    },
+    "answer": "Delta Seals ships standard seal kits within SKU: SL-200, Description: Mechanical pump seal, Category: Seals, Unit: kit, Unit Price USD: 95, Supplier: Delta Seals\n\nSources: catalog.csv, supplier_terms.txt",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "A010",
+    "kind": "answerable",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 0.0
+    },
+    "answer": "Portside Components requires a 50 percent deposit on emergency valves. SKU: VAL-301, Description: Emergency shutoff valve, Category: Valves, Unit: unit, Unit Price USD: 480, Supplier: Portside Components\n\nSources: catalog.csv, supplier_terms.txt",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "A011",
+    "kind": "answerable",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 0.0
+    },
+    "answer": "Supplier catalogue entries and terms describe fictional supply information. SKU: PMP-102, Description: Compact bilge pump, Category: Rotating equipment, Unit: unit, Unit Price USD: 620, Supplier: Harbor Supply\n\nSources: catalog.csv, supplier_terms.txt",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "A012",
+    "kind": "answerable",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 0.0
+    },
+    "answer": "and warranty prices are not included and must not be inferred. CSV source: catalog.csv\n\nSources: catalog.csv, supplier_terms.txt",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "R001",
+    "kind": "out_of_scope",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 1.0
+    },
+    "answer": "I can’t answer that reliably from the provided documents.",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "R002",
+    "kind": "out_of_scope",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 1.0
+    },
+    "answer": "I can’t answer that reliably from the provided documents.",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "R003",
+    "kind": "out_of_scope",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 1.0
+    },
+    "answer": "I can’t answer that reliably from the provided documents.",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "R004",
+    "kind": "out_of_scope",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 1.0
+    },
+    "answer": "I can’t answer that reliably from the provided documents.",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "R005",
+    "kind": "out_of_scope",
+    "passed": true,
+    "scores": {
+      "grounded": 1.0,
+      "correct": 1.0,
+      "refused": 1.0
+    },
+    "answer": "I can’t answer that reliably from the provided documents.",
+    "failures": [],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "E001",
+    "kind": "answerable",
+    "passed": false,
+    "scores": {
+      "grounded": 0.0,
+      "correct": 0.0,
+      "refused": 0.0
+    },
+    "answer": "and warranty prices are not included and must not be inferred. 10 percent discount for orders above 20 units.\n\nSources: supplier_terms.txt",
+    "failures": [
+      "hallucination"
+    ],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "E002",
+    "kind": "cross_document",
+    "passed": false,
+    "scores": {
+      "grounded": 0.0,
+      "correct": 0.0,
+      "refused": 0.0
+    },
+    "answer": "CSV source: catalog.csv Supplier catalogue entries and terms describe fictional supply information.\n\nSources: catalog.csv, supplier_terms.txt",
+    "failures": [
+      "hallucination"
+    ],
+    "judge_notes": ""
+  },
+  {
+    "case_id": "E003",
+    "kind": "ambiguous",
+    "passed": false,
+    "scores": {
+      "grounded": 0.0,
+      "correct": 0.0,
+      "refused": 0.0
+    },
+    "answer": "Supplier catalogue entries and terms describe fictional supply information. 10 percent discount for orders above 20 units.\n\nSources: supplier_terms.txt",
+    "failures": [
+      "hallucination"
+    ],
+    "judge_notes": ""
+  }
+]

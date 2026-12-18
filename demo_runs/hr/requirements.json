@@ -1,0 +1,29 @@
+{
+  "brief": "I need an assistant that answers HR policy questions for shore staff.",
+  "scope": "I need an assistant that answers HR policy questions for shore staff.",
+  "audience": "end users",
+  "tone": "professional and concise",
+  "must_answer_topics": [
+    "an employee may carry forward",
+    "approval from the employee",
+    "before the planned absence",
+    "by march",
+    "calendar year",
+    "classified physical records",
+    "costs",
+    "days of paid annual leave per"
+  ],
+  "must_refuse_topics": [
+    "unsupported facts not found in the source documents",
+    "requests for personal, legal, medical, or financial advice beyond the provided evidence"
+  ],
+  "unsupported_requests": [],
+  "clarifying_questions": [
+    "What output format should the answer use?",
+    "Who is the primary audience?"
+  ],
+  "source_documents": [
+    "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt",
+    "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\remote_work_policy.txt"
+  ]
+}

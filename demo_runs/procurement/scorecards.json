@@ -1,0 +1,38 @@
+[
+  {
+    "iteration": 0,
+    "passed": 17,
+    "total": 20,
+    "score": 0.85,
+    "grounded": 0.85,
+    "correct": 0.85,
+    "refused_correctly": 0.25
+  },
+  {
+    "iteration": 1,
+    "passed": 17,
+    "total": 20,
+    "score": 0.85,
+    "grounded": 0.85,
+    "correct": 0.85,
+    "refused_correctly": 0.25
+  },
+  {
+    "iteration": 2,
+    "passed": 17,
+    "total": 20,
+    "score": 0.85,
+    "grounded": 0.85,
+    "correct": 0.85,
+    "refused_correctly": 0.25
+  },
+  {
+    "iteration": 3,
+    "passed": 17,
+    "total": 20,
+    "score": 0.85,
+    "grounded": 0.85,
+    "correct": 0.85,
+    "refused_correctly": 0.25
+  }
+]

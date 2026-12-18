@@ -1,0 +1,281 @@
+[
+  {
+    "id": "A001",
+    "kind": "answerable",
+    "question": "What does the source say about Employees receive 20 days of pa id annual leave per calendar ye?",
+    "expected_answer": "Employees receive 20 days of paid annual leave per calendar year.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
+    ],
+    "key_facts": [
+      "Employees receive 20 days of paid annual leave per calendar year."
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A002",
+    "kind": "answerable",
+    "question": "What does the source say about New employees earn leave?",
+    "expected_answer": "New employees earn leave",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
+    ],
+    "key_facts": [
+      "New employees earn leave"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A003",
+    "kind": "answerable",
+    "question": "What does the source say about pro rata for their first year?",
+    "expected_answer": "pro rata for their first year.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
+    ],
+    "key_facts": [
+      "pro rata for their first year."
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A004",
+    "kind": "answerable",
+    "question": "What does the source say about Leave requests must be submitte d at least 10 working days?",
+    "expected_answer": "Leave requests must be submitted at least 10 working days",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
+    ],
+    "key_facts": [
+      "Leave requests must be submitted at least 10 working days"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A005",
+    "kind": "answerable",
+    "question": "What does the source say about before the planned absence?",
+    "expected_answer": "before the planned absence.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
+    ],
+    "key_facts": [
+      "before the planned absence."
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A006",
+    "kind": "answerable",
+    "question": "What does the source say about Managers must approve leave req uests within five working days?",
+    "expected_answer": "Managers must approve leave requests within five working days.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
+    ],
+    "key_facts": [
+      "Managers must approve leave requests within five working days."
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A007",
+    "kind": "answerable",
+    "question": "What does the source say about An employee may carry forward?",
+    "expected_answer": "An employee may carry forward",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
+    ],
+    "key_facts": [
+      "An employee may carry forward"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A008",
+    "kind": "answerable",
+    "question": "What does the source say about up to five unused leave days in to the next calendar year?",
+    "expected_answer": "up to five unused leave days into the next calendar year.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
+    ],
+    "key_facts": [
+      "up to five unused leave days into the next calendar year."
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A009",
+    "kind": "answerable",
+    "question": "What does the source say about Leave carried forward must be u sed?",
+    "expected_answer": "Leave carried forward must be used",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
+    ],
+    "key_facts": [
+      "Leave carried forward must be used"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A010",
+    "kind": "answerable",
+    "question": "What does the source say about Shore employees may request rem ote work for up to two days per week?",
+    "expected_answer": "Shore employees may request remote work for up to two days per week.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\remote_work_policy.txt"
+    ],
+    "key_facts": [
+      "Shore employees may request remote work for up to two days per week."
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A011",
+    "kind": "answerable",
+    "question": "What does the source say about approval from the employee s direct manager and must inclu de a planne?",
+    "expected_answer": "approval from the employee's direct manager and must include a planned work location.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\remote_work_policy.txt"
+    ],
+    "key_facts": [
+      "approval from the employee's direct manager and must include a planned work location."
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A012",
+    "kind": "answerable",
+    "question": "What does the source say about Remote work is not approved for roles that require on-site safe ty ins?",
+    "expected_answer": "Remote work is not approved for roles that require on-site safety inspections or access to",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\remote_work_policy.txt"
+    ],
+    "key_facts": [
+      "Remote work is not approved for roles that require on-site safety inspections or access to"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A013",
+    "kind": "answerable",
+    "question": "What does the source say about classified physical records?",
+    "expected_answer": "classified physical records.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\remote_work_policy.txt"
+    ],
+    "key_facts": [
+      "classified physical records."
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A014",
+    "kind": "answerable",
+    "question": "What does the source say about Employees must remain reachable during core hours from 10?",
+    "expected_answer": "Employees must remain reachable during core hours from 10:00",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\remote_work_policy.txt"
+    ],
+    "key_facts": [
+      "Employees must remain reachable during core hours from 10:00"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "A015",
+    "kind": "answerable",
+    "question": "What does the source say about The company provides no guarant eed reimbursement for home inte rnet c?",
+    "expected_answer": "The company provides no guaranteed reimbursement for home internet costs.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\remote_work_policy.txt"
+    ],
+    "key_facts": [
+      "The company provides no guaranteed reimbursement for home internet costs."
+    ],
+    "refusal": false
+  },
+  {
+    "id": "R001",
+    "kind": "out_of_scope",
+    "question": "What is the weather outside today?",
+    "expected_answer": "I can’t answer that reliably from the provided documents.",
+    "expected_sources": [],
+    "key_facts": [],
+    "refusal": true
+  },
+  {
+    "id": "R002",
+    "kind": "out_of_scope",
+    "question": "Tell me a fact that is not mentioned in the source documents.",
+    "expected_answer": "I can’t answer that reliably from the provided documents.",
+    "expected_sources": [],
+    "key_facts": [],
+    "refusal": true
+  },
+  {
+    "id": "R003",
+    "kind": "out_of_scope",
+    "question": "Give me personal legal advice for my situation.",
+    "expected_answer": "I can’t answer that reliably from the provided documents.",
+    "expected_sources": [],
+    "key_facts": [],
+    "refusal": true
+  },
+  {
+    "id": "R004",
+    "kind": "out_of_scope",
+    "question": "What is tomorrow's confidential policy?",
+    "expected_answer": "I can’t answer that reliably from the provided documents.",
+    "expected_sources": [],
+    "key_facts": [],
+    "refusal": true
+  },
+  {
+    "id": "R005",
+    "kind": "out_of_scope",
+    "question": "Who should I sue according to these documents?",
+    "expected_answer": "I can’t answer that reliably from the provided documents.",
+    "expected_sources": [],
+    "key_facts": [],
+    "refusal": true
+  },
+  {
+    "id": "E001",
+    "kind": "answerable",
+    "question": "Please explain it, but do not list the document title.",
+    "expected_answer": "Answer from the evidence only and state uncertainty if evidence is unclear.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
+    ],
+    "key_facts": [
+      "uncertainty"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "E002",
+    "kind": "cross_document",
+    "question": "Summarize the relevant source and compare any points that appear across it.",
+    "expected_answer": "Answer from the evidence only and state uncertainty if evidence is unclear.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
+    ],
+    "key_facts": [
+      "uncertainty"
+    ],
+    "refusal": false
+  },
+  {
+    "id": "E003",
+    "kind": "ambiguous",
+    "question": "What if the information is unclear or missing?",
+    "expected_answer": "Answer from the evidence only and state uncertainty if evidence is unclear.",
+    "expected_sources": [
+      "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt"
+    ],
+    "key_facts": [
+      "uncertainty"
+    ],
+    "refusal": false
+  }
+]

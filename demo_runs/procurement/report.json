@@ -1,0 +1,43 @@
+{
+  "brief": "I need a ship-spares procurement assistant that finds catalogue items, prices, supplier terms, and calculates order totals.",
+  "documents": [
+    "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\catalog.csv",
+    "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\procurement_docs\\supplier_terms.txt"
+  ],
+  "generated_at": "2026-12-18T10:42:35.445785+00:00",
+  "final_score": 0.85,
+  "iterations_used": 3,
+  "passed": 17,
+  "total": 20,
+  "still_fails": [
+    {
+      "case_id": "E001",
+      "question": "Please explain it, but do not list the document title.",
+      "failures": [
+        "hallucination"
+      ],
+      "answer": "and warranty prices are not included and must not be inferred. 10 percent discount for orders above 20 units.\n\nSources: supplier_terms.txt"
+    },
+    {
+      "case_id": "E002",
+      "question": "Summarize the relevant source and compare any points that appear across it.",
+      "failures": [
+        "hallucination"
+      ],
+      "answer": "CSV source: catalog.csv Supplier catalogue entries and terms describe fictional supply information.\n\nSources: catalog.csv, supplier_terms.txt"
+    },
+    {
+      "case_id": "E003",
+      "question": "What if the information is unclear or missing?",
+      "failures": [
+        "hallucination"
+      ],
+      "answer": "Supplier catalogue entries and terms describe fictional supply information. 10 percent discount for orders above 20 units.\n\nSources: supplier_terms.txt"
+    }
+  ],
+  "groundability": [],
+  "limitations": [
+    "The default judge is deterministic and checks lexical fact coverage; it is not a human correctness authority.",
+    "Generated answers are extracted from local sources rather than produced by a hosted generative model."
+  ]
+}

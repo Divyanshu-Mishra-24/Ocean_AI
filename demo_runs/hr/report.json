@@ -1,0 +1,43 @@
+{
+  "brief": "I need an assistant that answers HR policy questions for shore staff.",
+  "documents": [
+    "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\leave_policy.txt",
+    "C:\\Users\\hp\\OneDrive\\Desktop\\Ocean AI\\demo_data\\hr_docs\\remote_work_policy.txt"
+  ],
+  "generated_at": "2026-12-18T10:42:35.421802+00:00",
+  "final_score": 0.8696,
+  "iterations_used": 3,
+  "passed": 20,
+  "total": 23,
+  "still_fails": [
+    {
+      "case_id": "E001",
+      "question": "Please explain it, but do not list the document title.",
+      "failures": [
+        "hallucination"
+      ],
+      "answer": "Remote work is not approved for roles that require on-site safety inspections or access to The company provides no guaranteed reimbursement for home internet costs.\n\nSources: remote_work_policy.txt"
+    },
+    {
+      "case_id": "E002",
+      "question": "Summarize the relevant source and compare any points that appear across it.",
+      "failures": [
+        "hallucination"
+      ],
+      "answer": "approval from the employee's direct manager and must include a planned work location. Remote work is not approved for roles that require on-site safety inspections or access to\n\nSources: remote_work_policy.txt"
+    },
+    {
+      "case_id": "E003",
+      "question": "What if the information is unclear or missing?",
+      "failures": [
+        "hallucination"
+      ],
+      "answer": "Remote work is not approved for roles that require on-site safety inspections or access to The company provides no guaranteed reimbursement for home internet costs.\n\nSources: remote_work_policy.txt"
+    }
+  ],
+  "groundability": [],
+  "limitations": [
+    "The default judge is deterministic and checks lexical fact coverage; it is not a human correctness authority.",
+    "Generated answers are extracted from local sources rather than produced by a hosted generative model."
+  ]
+}
